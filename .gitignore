@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Data files (don't commit raw Reddit data)
+data/raw/*.json
+data/raw/*.csv
+*.pkl
+
+# Credentials (NEVER commit these!)
+.env
+config.ini
+credentials.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Analysis outputs (optional - can commit these)
+# outputs/*.csv
+# outputs/*.txt

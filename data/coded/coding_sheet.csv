@@ -1,0 +1,687 @@
+id,date,subreddit,type,title,text,score,theme_1,theme_2,theme_3,notes
+1kz83p1,2025-05-30,ClinicalResearch,post,_Confession thread- Hello weary researcher. Those sins you committed are weighing down on your metrics. Come confess and be free from those protocol deviations.,,218,,,,
+1l6dotv,2025-06-08,ClinicalResearch,post,Protocol Deviation if subject is at fault,"Im curious what the industry practice is with handling protocol deviations that are due to the subjects fault. For example, if the site attempts a followup phone call with a subject per protocol but the subject never answered or returns the call. Per the language in the protocol, it would be a protocol deviation; however, since the site did everything they could and properly documented attempts, would that be a deviation to be documented?
+
+The regulatory guidance is kind of vague on this point. ",28,,,,
+mwnwxd0,2025-06-08,ClinicalResearch,comment,Comment on: Protocol Deviation if subject is at fault...,PDs are not meant to ding the site always. PD documentation is meant to explain data trends. So I would actually document heavily when a PD is not the site’s fault especially due to subject noncompliance that looks better on the site rather than not documenting a PD. The site’s role is to document all things regarding the study both due to site operations or due to subject noncompliance,212,,,,
+mwnx9dt,2025-06-08,ClinicalResearch,comment,Comment on: Protocol Deviation if subject is at fault...,Protocol deviations are meant to be exactly what they sound like- a deviation or change from the protocol.,64,,,,
+mwo5kia,2025-06-08,ClinicalResearch,comment,Comment on: Protocol Deviation if subject is at fault...,"I hate the way “protocol deviation “ is looked at as an evil deed. The fact is no site is perfect. With the complexity of protocols now, there is no way you will get away without having a single deviation.",49,,,,
+mwnx80w,2025-06-08,ClinicalResearch,comment,Comment on: Protocol Deviation if subject is at fault...,"A deviation’s occurrence is not fully about who was “at fault”. If the protocol requires something and it didn’t occur or wasn’t conducted correctly, then there was a deviation from the protocol and a PD needs to be documented. 
+
+Yes if the “fault” is due to subject non-compliance vs. staff error then there will be different approaches in terms of corrective or preventative actions, but at the end of the day the reason the PD occurred doesn’t have to do with whether it should be reported or not.",38,,,,
+mwnyaw7,2025-06-08,ClinicalResearch,comment,Comment on: Protocol Deviation if subject is at fault...,In my experience MOST protocol deviations are the subjects fault. You still have to report them as deviations,30,,,,
+1n0up7g,2025-08-26,ClinicalResearch,post,Protocol deviations,,140,,,,
+natdn0f,2025-08-26,ClinicalResearch,comment,Comment on: Protocol deviations...,![gif](giphy|l0ExayQDzrI2xOb8A),21,,,,
+nati022,2025-08-26,ClinicalResearch,comment,Comment on: Protocol deviations...,[removed],18,,,,
+nauhwqe,2025-08-26,ClinicalResearch,comment,Comment on: Protocol deviations...,Bobber kurwa,6,,,,
+nbeplh8,2025-08-29,ClinicalResearch,comment,Comment on: Protocol deviations...,Once had a Sponsor demand I write a PD because the heart monitor was taken off at 29 min 95 seconds instead of 30 min 0 seconds post dose. I wrote the most passive aggressive PD report and was not in fact sorry 😂,2,,,,
+nbljyny,2025-08-30,ClinicalResearch,comment,Comment on: Protocol deviations...,lol,2,,,,
+1o4ydje,2025-10-12,ClinicalResearch,post,The lack of blood pressure readings protocols in studies renders them useless,"Hello,  
+I'm not a doctor or a researcher, just a person trying to make sense out of certain things related to blood pressure. I recently learned that many people including myself have different readings on each hand, right hand tend to have 5-10 point higher systolic reading for many people as I understand.  
+The ""ideal"" baseline blood pressure of 120/80 as I understand comes from studies, SPRINT blood pressure study for example.
+
+The thing I don't understand is how you can reliably compare you",0,,,,
+nj5jwcf,2025-10-12,ClinicalResearch,comment,Comment on: The lack of blood pressure readings protocols in s...,Pretty frequently the protocol or the eCRF will state that you need to record the arm it was taken on.,24,,,,
+nj5l0zs,2025-10-12,ClinicalResearch,comment,Comment on: The lack of blood pressure readings protocols in s...,I have never seen a protocol that *doesnt* require BP measurements to be made on the same hand from beginning to end of study.,20,,,,
+nj5kvet,2025-10-12,ClinicalResearch,comment,Comment on: The lack of blood pressure readings protocols in s...,"There’s a range of normal in humans. 
+Not the same as engineering where things are accurate at a point- not range.",17,,,,
+nj5mo9m,2025-10-12,ClinicalResearch,comment,Comment on: The lack of blood pressure readings protocols in s...,"Protocols or CRF’s can and do specify that the side should be recorded and kept consistent throughout the study. Very hard to specify which side, what about women that have had node removal during a mastectomy? Or someone with an AV fistula? Or someone with hemiparesis after a stroke?",17,,,,
+nj5wcjk,2025-10-12,ClinicalResearch,comment,Comment on: The lack of blood pressure readings protocols in s...,"The SPRINT trial does appear to state in their [MOP](https://www.sprinttrial.org/public/MOP_Excerpt_about_BP_Measurement.pdf) (made publicly available) that readings should be taken on the right arm, unless there is a medical reason to take it on the other arm. 
+
+That being said, one, um, *fun* nuance of clinical trials is that the database often asks for specific data points not otherwise listed in a protocol (which is why seasoned clinical research coordinators know to ask for a copy of their ",11,,,,
+1idm4xx,2025-01-30,ClinicalResearch,post,Protocol Deviations,What are your thoughts on a site that does not self-report protocol deviations.  They only report the ones listed in the monitor letters and not consistently. ,8,,,,
+ma0462q,2025-01-30,ClinicalResearch,comment,Comment on: Protocol Deviations...,"Gonna need more context on this one. Is it minor stuff that only an auditor would ever care about, stuff that affects patient safety, stuff that affects the study end point data quality..what we talkin bout?",17,,,,
+ma0dnl0,2025-01-30,ClinicalResearch,comment,Comment on: Protocol Deviations...,"What do you mean by self-report? As in, following their own internal reporting system, or reporting to the IRB? 
+
+If the latter, have you confirmed that all the PDs meet the IRB’s reporting requirements? The big Central IRBs only want to see PDs that impacted patient safety. 
+
+Personally, as a CRA, I make sure I have documentation of the site’s review and assessment of the PD (eg, does the site determine it to be reportable?). If one is reportable, I follow up until it’s done, and collect the re",8,,,,
+ma0c4qk,2025-01-30,ClinicalResearch,comment,Comment on: Protocol Deviations...,"Does the site have an SOP about identification, documentation, management, and/or submission of protocol deviations? They should have an SOP that at least mentions deviations",5,,,,
+ma0vuzh,2025-01-30,ClinicalResearch,comment,Comment on: Protocol Deviations...,"Wait, you're the one who posted a few weeks ago about research fraud at your site but no actual concrete evidence you could provide that it was *actually* fraud...?
+
+https://www.reddit.com/r/clinicalresearch/comments/1hhq956/research_fraud/",5,,,,
+ma23cr5,2025-01-30,ClinicalResearch,comment,Comment on: Protocol Deviations...,"OP, between the last post and this one , forgive me for saying this, but you sound like you could really benefit from training in order to give you confidence in your decisions surrounding clinical trial requirements and regulations",5,,,,
+1nzpep5,2025-10-06,ClinicalResearch,post,Protocol Organization Template,I am a new CRA and wanted to see what tools you used to organize key protocol information to break it down for drug studies.,1,,,,
+ni3pnvk,2025-10-06,ClinicalResearch,comment,Comment on: Protocol Organization Template...,"Old school, I print out the synopsis, the inclusion exclusion and assessment tables, then read thru the protocol for anything that might be a specific procedure or something that could be a problem during conduct. 
+
+Once the SIV slides are out (depending on who is authoring them), I also refer back to those a lot too.",3,,,,
+1lfd8wa,2025-06-19,ClinicalResearch,post,CRC friends: If I could auto-create 80% of your protocol in minutes… would that save you 10+ hours?,"I’ve been studying the day-to-day chaos CRCs deal with — and honestly, massive respect to all of you.
+
+From what I’ve seen:
+
+You get handed 50+ page protocols
+
+Then expected to manually build source docs, visit logs, recruitment plans, delegation logs...
+
+Under insane time pressure.
+
+With zero automation tools tailored for you.
+
+
+So I’ve been building a tool that instantly turns a protocol into those startup docs.
+
+But before I go further — I want your honest feedback.
+
+Would something like this",0,,,,
+myn89cr,2025-06-19,ClinicalResearch,comment,Comment on: CRC friends: If I could auto-create 80% of your pr...,"I’m not a CRC, but you’d need more than the protocol to achieve this, and you’d need to adequately address the fact that all of these documents are governed by strict confidentiality agreements, i.e., they can’t just be uploaded into some online tool.",31,,,,
+mynauod,2025-06-19,ClinicalResearch,comment,Comment on: CRC friends: If I could auto-create 80% of your pr...,A CRC at a site gets no freedom to pick this tool. You'd have to sell it to the sponsors as it's ultimately their protocol.,12,,,,
+myn8ib9,2025-06-19,ClinicalResearch,comment,Comment on: CRC friends: If I could auto-create 80% of your pr...,"My site provides delegation log templates. I wouldn’t trust a program to determine who is qualified to do what tasks. 
+
+Source docs are often also given by the sponsor. I only created source docs when a data point would be routinely missed because it’s not SOC to collect it. 
+
+Recruitment plans are made by discussing with the investigators and clinic staff. 
+
+I liked making visit tracking logs because it helped me solidify the timeline in my head more. 
+
+All of this is also created during study ",11,,,,
+myng5op,2025-06-19,ClinicalResearch,comment,Comment on: CRC friends: If I could auto-create 80% of your pr...,"Protocol - sites could not share the protocol with a third party, so your tool would not get access to this unless you have a contract in place with the sponsor directly.
+
+Building Source Docs - this is incredibly, incredibly site-dependent on what they capture as SOC vs not, and would also require you to have contracts/agreements in place with whatever EMR vendor the site has and to figure out how to code to pull specific data from that EMR, which is virtually impossible. For example, EPIC is n",8,,,,
+n73uxq3,2025-08-05,ClinicalResearch,comment,Comment on: Understanding Clinical Trial Protocols...,It’s less about training and more about experience. The more protocols you read (and observe in terms of operations and data) the easier it is.,8,,,,
+n73jrh8,2025-08-05,ClinicalResearch,comment,Comment on: Understanding Clinical Trial Protocols...,"Don't think there are any formal resources, just whatever works for people. Here's a similar topic: https://www.reddit.com/r/clinicalresearch/comments/1fn9oqn/crcs_how_do_you_study_protocols/",3,,,,
+n74mmgo,2025-08-05,ClinicalResearch,comment,Comment on: Understanding Clinical Trial Protocols...,https://m.youtube.com/watch?v=rsOr7XfBOrk,1,,,,
+n79znik,2025-08-06,ClinicalResearch,comment,Comment on: Understanding Clinical Trial Protocols...,[removed],1,,,,
+n740j02,2025-08-05,ClinicalResearch,comment,Comment on: Understanding Clinical Trial Protocols...,Thanks. This is helpful.,1,,,,
+1ll7iq2,2025-06-26,ClinicalResearch,post,Protocol signature page: signed before or after IRB submission?,"Hi everyone,
+
+Is there a defined timeframe that the PI protocol signature page needs to be signed in?
+
+Does it need to be signed before or after IRB submission? Or is the timeframe not important?
+
+Thanks!",9,,,,
+mzxiprk,2025-06-26,ClinicalResearch,comment,Comment on: Protocol signature page: signed before or after IR...,"Hey! In most cases, there's no universally mandated timeframe for when the PI signs the protocol signature page, but it typically depends on the sponsor’s SOPs or the site's internal processes.
+
+That said, many sponsors prefer it to be signed before IRB submission, mainly to confirm that the PI has reviewed and agrees with the protocol version being submitted. It's often part of the site qualification or regulatory packet.
+
+However, I've also seen situations where it's signed after IRB submissio",15,,,,
+mzxp541,2025-06-26,ClinicalResearch,comment,Comment on: Protocol signature page: signed before or after IR...,"Before. Cuz you gotta recieve the protocol, read the protocol, ponder whether you got the resource and patient pool Sponsor needs, then agree to participate the study and sign the protocol signature page.",7,,,,
+mzyoz2w,2025-06-26,ClinicalResearch,comment,Comment on: Protocol signature page: signed before or after IR...,Only after the PI has read every single word,5,,,,
+mzz4qlk,2025-06-26,ClinicalResearch,comment,Comment on: Protocol signature page: signed before or after IR...,"PI usually gets protocol at  QV (if available), PSPs generally aren’t collected then… doesn’t mean PI is any more (or less) knowledgeable after selection or prior to IRB submission. Technically still not trained until SIV. So just get it when you get it, don’t stress it.",3,,,,
+mzxezw4,2025-06-26,ClinicalResearch,comment,Comment on: Protocol signature page: signed before or after IR...,"For central, you wouldn’t receive the protocol before it’s approved. So in that case signature, training, and implementation occurs after approval. I’m assuming you are a local IRB site? You likely have an SOP regarding this if I had to guess.
+
+The PSP is simply an acknowledgement of receipt. I don’t think the timeframe matters though. I honestly don’t think I’d catch this as a CRA haha",5,,,,
+1kdtr1g,2025-05-03,ClinicalResearch,post,Discrepancy between PIS and Protocol,"Wonder anybody with regulatory expertise could advise?
+
+The PIS stated patient may be withdraw if is in their best interest; Protocol mandated withdrawal if confirmed progression at any point of study, even if patient already started trial mandated pre conditioning treatment. 
+
+For me that's a clear ethical and regulatory concern. How would you approach?",3,,,,
+mqdl7f6,2025-05-03,ClinicalResearch,comment,Comment on: Discrepancy between PIS and Protocol...,"These look like different criteria: PIS is withdrawal due to patient decision and the one in protocol is withdrawal due to disease progression. If you read the protocol carefully, there should be withdrawal of treatment not study participation since there patients should still be followed.",3,,,,
+mqeijif,2025-05-03,ClinicalResearch,comment,Comment on: Discrepancy between PIS and Protocol...,"in the pis is clearly stated the investigator or the sponsor could remove you from study treatment without patient consent if is in their best interest. but protocol mandated patient removal from treatment at any stages of study if confirmed progression. 
+
+the reason why i am asking is if the patient is already at the critical stage of conditioning, literally days before actual study treatment, if there's any confirmation of progression, if the Investigator did not remove the patient, despite et",2,,,,
+mqg4yx5,2025-05-03,ClinicalResearch,comment,Comment on: Discrepancy between PIS and Protocol...,"I think the key word is 'May' in the pis but 'Must' in the protocol, that's what makes me feel uneasy about the consent process. It will be tough to explain to the patients that at any points if disease progression is suspected they will be removed.",2,,,,
+mqgb3dr,2025-05-03,ClinicalResearch,comment,Comment on: Discrepancy between PIS and Protocol...,"You're overthinking it. By PIS, do you mean Participant Information Sheet? Patient-facing documents often use simplified language for enhanced readability. The basic idea is  if continuing participation would put the participant at increased health risk, they will be withdrawn from the study. Your PI should be making the clinical assessment, and if they're a competent doctor there shouldn't be any confusion about this. Have you asked your PI about it?",1,,,,
+mqjztsi,2025-05-04,ClinicalResearch,comment,Comment on: Discrepancy between PIS and Protocol...,Ah here comes the best part. their response - is up to the Investigator.,1,,,,
+1lm2t14,2025-06-27,ClinicalResearch,post,Does Anyone Know Where I Can Find the FDA ICH M11 Protocol Template in Word Format?,"I have looked everywhere and can only find PDFs. We are starting a global study and I don't want to write this from scratch. If anyone can point me in the right direction, I would really appreciate it!!",2,,,,
+1lefkco,2025-06-18,ClinicalResearch,post,Protocol deviation logs,Looking for any insight into best practice for when to obtain PI signature on protocol deviations logs. Should signature be obtained prior to or after monitoring visit? Or is it standard across the industry to use pi initials instead of signature? ,1,,,,
+myj4ap1,2025-06-18,ClinicalResearch,comment,Comment on: Protocol deviation logs...,"I used to do them before monitor visits. Now we review them at regular PI oversight meetings which, in my opinion, is even better because they are captive ;)",3,,,,
+myfwa47,2025-06-18,ClinicalResearch,comment,Comment on: Protocol deviation logs...,Sign prior to monitoring visit and submission to IRB.,3,,,,
+mygekxe,2025-06-18,ClinicalResearch,comment,Comment on: Protocol deviation logs...,"Prior to monitoring visits. I usually tell sites that you are accepting these protocol deviations as accurate and true deviations. Once a monitor comes they get file, by signing before you have time to review them for accuracy",3,,,,
+1k0y3l2,2025-04-16,ClinicalResearch,post,Protocol deviations,"So I had 12 patients set for follow up from September-December 2024. 5 of these patients are causing a big problem. 4 are refusing to come in for various reasons, but will continue in the study if they can follow up with their doctor outside of our site. I was always told to do that instead of let a patient withdraw, so you still collect data. Since these 4 people followed up outside of our site, I wasn’t able to do 6MWT with them or ensure that labs/EKGs were done, and also couldn’t coordinate ",6,,,,
+mnhsq7e,2025-04-16,ClinicalResearch,comment,Comment on: Protocol deviations...,"Happens all the time, they withdrew from  active follow up but are continuing to allow survival contact. 
+
+Patient is allowed to say no and you reacted appropriately and explored what they would allow.
+
+Again, this happens all the time in studies where overall survival is an endpoint.",20,,,,
+mnhw4yb,2025-04-16,ClinicalResearch,comment,Comment on: Protocol deviations...,"My only concern would be whether or not you have approval to get data from an outside organization. Otherwise I don’t see these as major deviations. Patients have the right to withdraw as they like. As long as the PI has tried to have a conversation about the importance of follow up with the site, there’s not much else you can do.",12,,,,
+mnk2z21,2025-04-17,ClinicalResearch,comment,Comment on: Protocol deviations...,"It’s not a PD if the subject withdrew consent.
+
+The subjects are not causing problems but withdrawing consent. They have every right to do this. 
+
+You need to make sure the conversations you hare having with subjects are clearly documented in subject records, so you can show at at exactly which date the subject withdrew consent, and what, if anything, they agreed to continue (eg record review, survival follow-up, etc). 
+
+I would also recommend letting your CRA and manager know when events like t",5,,,,
+mni3k15,2025-04-16,ClinicalResearch,comment,Comment on: Protocol deviations...,"It takes a lot of effort to explain participants whar they need to do and why they need to do it, before they consent. If you emphasise the necessity of visits, maybe some of them won't sign in. But I guess everybody say they will comply with protocol and then just disregard it. Sorry, I am not English speaker.",2,,,,
+mo0c7no,2025-04-19,ClinicalResearch,comment,Comment on: Protocol deviations...,"What are the primary, secondary endpoints?  If that is the missing data, the statisticians for sponsor would most likely have to do an impact analysis.  If the missing data is safety data, it's protocol deviations, but may be okay.",1,,,,
+1jroua7,2025-04-04,ClinicalResearch,post,CRA and Site numbers/Protocol,What is a reasonable number of study protocols that can be assigned to a CRA of less that 2 years of experience? And how many sites per protocol? Is 8 protocol with 35 sites within reason? Is this the going rate for CROs? ,5,,,,
+mlgcog5,2025-04-04,ClinicalResearch,comment,Comment on: CRA and Site numbers/Protocol...,"I mean, 8 protocols and 35 sites seem like a shit ton. However, I think we need more info. Are any of these sister protocols?  Are some of the 35 sites satellite sites?  Are you responsible for just the monitoring aspect or are you also responsible for all of the admin work like tmf filing?  What kind of studies are these?  How much sdr/sdv is expected?  Are you just the unblinded monitor?
+
+So while 8 and 35 seem insane, and it probably is, just saying 8 and 35 without any context can be a bit m",14,,,,
+mlgg66e,2025-04-04,ClinicalResearch,comment,Comment on: CRA and Site numbers/Protocol...,Risk-based or traditional monitoring scheme?,5,,,,
+mlghqdb,2025-04-04,ClinicalResearch,comment,Comment on: CRA and Site numbers/Protocol...,[removed],3,,,,
+mlnkupo,2025-04-06,ClinicalResearch,comment,Comment on: CRA and Site numbers/Protocol...,"35 sites is a lot for any CRA of any experience level. Practically thinking of how much travel you have to do, is enough to show it's not sustainable. However, 8 protocols does not sound crazy depending on how much work is involved. e.g if you had 8 protocols at 1 site each then thats manageable...its the number of sites (despite how many protocols) thats alarming!",2,,,,
+mlt7cnf,2025-04-06,ClinicalResearch,comment,Comment on: CRA and Site numbers/Protocol...,8 protocols for the same compound may be reasonable but 35 sites even for 1 protocol is way too much.,2,,,,
+1jgr19o,2025-03-21,ClinicalResearch,post,What’s the Most Frustrating Part of Designing Multi-Country Clinical Trial Protocols?,"Hey guys,   
+For those who’ve designed trials spanning multiple countries: **What’s the single most frustrating part** of aligning protocols with multiple regulations? 
+
+* Do you have a system for tracking regulatory changes?
+* Any secret weapons to reconcile conflicting requirements?
+* Or do you just chug coffee and pray?
+
+*(Asking for a friend who’s 90% coffee at this point.)*",1,,,,
+mj4tap9,2025-03-22,ClinicalResearch,comment,Comment on: What’s the Most Frustrating Part of Designing Mult...,"The way my companies have done it, we always end up with multiple, region specific, protocol versions.  Like we’d have our main protocol we submit every for initial HA review, but then the US will require a Part 1 run-in, and Japan wants a different one/study style, and then we get through the CTA submission in EU and they have feedback as well that we need to incorporate which become an EU specific version of the protocol. 
+
+The way I prefer it done, is all one protocol version with different c",3,,,,
+mjdktux,2025-03-23,ClinicalResearch,comment,Comment on: What’s the Most Frustrating Part of Designing Mult...,"The biggest frustrations we see are the downstream effects. Having to run different designs (even if only partly different) in parallel generates lots of duplicate work, contracts, and so on. Even if a study team is clever enough to make it all fit within a single protocol document, their vendors may still have to manage things as separate studies – often translating into two, three, or several times the cost.
+
+You also have the issue of funneling those different designs into common threads at d",2,,,,
+mj85ch0,2025-03-22,ClinicalResearch,comment,Comment on: What’s the Most Frustrating Part of Designing Mult...,You will have to create a country specific protocol or mention it in the same Protocol of which count it is or isn't applicable.,1,,,,
+mjnxdfi,2025-03-25,ClinicalResearch,comment,Comment on: What’s the Most Frustrating Part of Designing Mult...,"Super helpful insight—thanks for sharing your approach!
+
+The single-master protocol with distinct cohorts/subgroups per region definitely sounds cleaner. Do you run into any operational or logistical headaches managing multiple cohorts or nested groups within a single protocol document?
+
+Also, interesting you mentioned RAID logs and OneNote. Have you ever found any limitations or frustrations using these tools to track country-specific regulatory requirements?",1,,,,
+1iq3jou,2025-02-15,ClinicalResearch,post,Protocol Build Costs,Any idea what it costs to build out the schema of the protocol into a template format to create calendars for patient events & financial tracking associated those events? Thanks.,7,,,,
+mcz2rn3,2025-02-15,ClinicalResearch,comment,Comment on: Protocol Build Costs...,At my institution it depends on if it is an FDA/sponsor trial v and internal study. 3k for FDA/sponsor 1500 for internally funded study,3,,,,
+mcwvflk,2025-02-15,ClinicalResearch,comment,Comment on: Protocol Build Costs...,Do you mean write the protocol? Or what are you referring to?,2,,,,
+md5fjn1,2025-02-16,ClinicalResearch,comment,Comment on: Protocol Build Costs...,"If you just need the schedule of assessments or events, I’d be happy to charge my ‘hourly’ lol. You may even be able to get a program to do it for you.  The effort to do it would depend on protocol complexity. if you need coverage determinations and billing modifiers included, the MCA process takes much longer. I prefer to do them myself, but lots of institutions use the vendors above. Underrated with excellent service, go with Elevate Clinical Research Solutions. I liked working with them as a ",2,,,,
+mcwym71,2025-02-15,ClinicalResearch,comment,Comment on: Protocol Build Costs...,"Do you mean like a coverage analysis grid? Listing of SoA, with indicated time points and where they should be billed to?",1,,,,
+mcwytte,2025-02-15,ClinicalResearch,comment,Comment on: Protocol Build Costs...,Are you looking for an independent consultant or an organisation that offers this service?,1,,,,
+1i7v1ta,2025-01-22,ClinicalResearch,post,Protocol Deviation Management,"Fellow CRAs —
+How do you guys manage your protocol deviations? Do you guys keep a log? How do you document whether it’s IRB reportable or not? What do you do to close each PD?
+
+Just wanna make sure I’m managing it correctly!",5,,,,
+m8o6hhz,2025-01-22,ClinicalResearch,comment,Comment on: Protocol Deviation Management...,Refer to your study's Protocol Deviation Plan.,14,,,,
+m8ok5z2,2025-01-23,ClinicalResearch,comment,Comment on: Protocol Deviation Management...,"The IRB has a manual or guide, it will specify what needs to be reported.
+
+Every study should have a Deviation document that spells out specific Important PDs and what information is required.
+
+For my CTMS, we have a deviation section where all deviations are recorded, reviewed, approved, etc.",3,,,,
+m8opmox,2025-01-23,ClinicalResearch,comment,Comment on: Protocol Deviation Management...,"Subject-level deviations (e.g. PK sample not collected)  are usually captured directly in the EDC system, while any site-level issues (e.g. centrifuging ALL PK samples incorrectly) are documented on a sponsor-provided log. The log is just a running record that keeps track of all deviations over the life of the study. Best practice is to list PDs in your visit report.  If any of the PDs require further investigation, reporting to the IRB, or a RCA, you should open an action item in your report so",3,,,,
+m8pqhyc,2025-01-23,ClinicalResearch,comment,Comment on: Protocol Deviation Management...,"We have a monitoring report. There’s a chart on the report where we write PDs, including Action Items such as -site to log PD- 
+And the EDC has the site collected log. 
+I issue queries in the EDC for new PDs.",1,,,,
+m8qa787,2025-01-23,ClinicalResearch,comment,Comment on: Protocol Deviation Management...,You should have a patient level log for each patient and record on that log whether it's reportable or not,1,,,,
+mhemzri,2025-03-12,ClinicalResearch,comment,Comment on: Protocol Training 😵‍💫...,"When I was a CRC, I would physically track down the ones not doing their training and bring a training log with me for them to sign right then and there. Always worked for me!",14,,,,
+mhexxow,2025-03-12,ClinicalResearch,comment,Comment on: Protocol Training 😵‍💫...,Send the email with a read receipt? Doesn’t always help but doesn’t hurt,5,,,,
+mhezugg,2025-03-12,ClinicalResearch,comment,Comment on: Protocol Training 😵‍💫...,I’d have a meeting reminding them they can’t perform study related activities until they’re trained. And that if you don’t have trained staff you can’t see patients. Let the PI know this in case they’re not aware even though they should be. Set the expectation to get it done and escalate if it’s not.,6,,,,
+mhfuxgz,2025-03-12,ClinicalResearch,comment,Comment on: Protocol Training 😵‍💫...,Our reg person used to send emails with a voting button. You literally just had to click the button that said “I have reviewed and understand the protocol/amendment”. She would also regularly corner them at team meetings.,4,,,,
+mhf8pp0,2025-03-12,ClinicalResearch,comment,Comment on: Protocol Training 😵‍💫...,"I've tried a follow up method that works 90%of the time
+
+When sending 1st follow up, write follow up number 1 at the start of your email, then follow up no 2 on the 2nd one... Usually by 3rd or 4th follow up, people tend to respond.
+
+Another trick to get PI's attention is to change the email subject, try the following
+
+*PI response Requested* Overdue training for protocol amendment 
+
+
+These methods have worked for me..",2,,,,
+1jj1o0i,2025-03-24,ClinicalResearch,post,Clinical trial protocol writers - what are your biggest challenges?,"Hi Everyone! I'm interested in learning more about the protocol development process for clinical trials. As someone trying to better understand this field, I'd love to hear from those of you who regularly work on trial protocols:
+
+1. What aspects of protocol writing do you find most challenging or time-consuming?
+2. How do you typically collaborate across different functions (clinical, stats, regulatory, etc.) when developing protocols?
+3. Are there particular sections that consistently cause he",3,,,,
+mjk8y09,2025-03-24,ClinicalResearch,comment,Comment on: Clinical trial protocol writers - what are your bi...,"Endpoints and eligibility criteria are the fun bits for me and then ensuring consistency of these across a 100+ page document as you go through endless rounds of revision. I enjoy the research aspect of protocol design looking at similar trials, tracking amendments of competitors to see what was revised and incorporating regulator feedback.",3,,,,
+mk8tqir,2025-03-28,ClinicalResearch,comment,Comment on: Clinical trial protocol writers - what are your bi...,I enjoy the research aspect of it too and that's what drew me into this field! I had a couple of follow up questions I sent you a DM about!,1,,,,
+1hqfhzx,2024-12-31,ClinicalResearch,post,"FDA Guidance on Defining, Identifying, and Reporting of Protocol Deviation and Important Protocol Deviation",,33,,,,
+m7cm22f,2025-01-15,ClinicalResearch,comment,"Comment on: FDA Guidance on Defining, Identifying, and Reporti...","As far as I know the FDA never defined PDs, not even as Major or Minor, but I could be wrong.
+
+I have only seen previous FDA documentation of PDs in relation to how 'Important PDs' should be documented in the CSR.
+
+E3, CSR Requirements; page  16 10.2 https://www.fda.gov/media/71271/download
+
+E3 Q&A Guide - Pg 6 Q & A7 https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e3-structure-and-content-clinical-study-reports-questions-and-answers-r1
+
+E6R3 - Pg 25, 3.9.3  https://www.",1,,,,
+m7aykbj,2025-01-15,ClinicalResearch,comment,Comment on: Site Staff CVs and Protocol Training ...,"Nothing you can do as a Sponsor. As you mentioned, site staff is responsibility of PI. Unless there’s data integrity / safety issues / protocol deviations that should be escalated, a new SC is just part of the process. As long as you have documentation as the Sponsor you are trying to retrain and address the issue then that’s all you can do!",5,,,,
+m7e91ec,2025-01-15,ClinicalResearch,comment,Comment on: Site Staff CVs and Protocol Training ...,"I’ve done “SIV Refresher” trainings for a couple of my sites where quality/integrity was concerning. Like an abbreviated SIV focused on the main concerns and billed as a monitoring visit. Maybe sponsor would be open to this. If not, if I were the CRA I would at least attempt to schedule a site contact/phone call with the CRC prior to first patient screened to make sure site is adequately prepped. Taking the extra time to be proactive rather than reactive can save a lot of headache and time.",1,,,,
+m7jdezm,2025-01-16,ClinicalResearch,comment,Comment on: Site Staff CVs and Protocol Training ...,All you can do is continue documenting all the missing stuff. Whether you need a CV should be sponsor SOP.,1,,,,
+m7g4f0h,2025-01-16,ClinicalResearch,comment,Comment on: Site Staff CVs and Protocol Training ...,"Yeah we have done exactly that with other sites before so I am not sure why the management is so hesitant for this site in particular. I’m assuming it might be due to being so close to reaching total participants for the study. But still…a refresher would save a lot of headache for sure! Like someone else said, I guess documenting the request for one and all the questions from the site is the only thing to do.",1,,,,
+m7jm7xa,2025-01-16,ClinicalResearch,comment,Comment on: Site Staff CVs and Protocol Training ...,Yep! It is in our SOP which is why I was surprised by their response. We’ve collected all GCPs and I guess calling it good.,1,,,,
+1hpev9t,2024-12-29,ClinicalResearch,post,Does Advarra require FDA approval prior to review of a protocol amendment?,Anyone have recent experience with this? Does the requirement change if the protocol amendment is for an IIT or can the IRB review as soon as the amendment is submitted to FDA?,2,,,,
+m4lnubq,2024-12-30,ClinicalResearch,comment,Comment on: Does Advarra require FDA approval prior to review ...,Why would you submit and cost yourself potential additional fees to resubmit again if FDA has questions and requires you to update your protocol? Always a good idea to wait for approval before submitting to IRB...also wouldn't you submit all other related documents such as consent forms with updated information?,3,,,,
+m4qespk,2024-12-31,ClinicalResearch,comment,Comment on: Does Advarra require FDA approval prior to review ...,To speed up timelines for IRB review and FDA review in parallel. This way we can begin enrollment on the new protocol as soon as possible rather than waiting on one then the other.,2,,,,
+1gu0yg6,2024-11-18,ClinicalResearch,post,Statistical review of the protocol.,"Hello fellow clinical researchers, 
+
+I'm developing a protocol and need a statistician to review the main and secondary objectives and identify the statistical methods and suggest best statistical analysis to fit the protocol.
+The protocol is fairly simple 3 groups, PerOs IP, Screening, inclusion and 4 follow up visits during the span of 2 months.
+
+Please write me PM if you're interested and put up your budget.
+
+Cheers,",1,,,,
+lxst0l8,2024-11-18,ClinicalResearch,comment,Comment on: Statistical review of the protocol....,"I've gotten statisticians from Upwork before, I would check there",2,,,,
+lxz3fzd,2024-11-19,ClinicalResearch,comment,Comment on: Statistical review of the protocol....,Thank you.,1,,,,
+1lw0tel,2025-07-09,ClinicalResearch,post,Oncology vs. Other Studies,"Hi guys,
+
+I currently work on complex, non-oncology clinical trials (I don't want to say due to potential risk for ID). Think neurology, cardiology, or rare disease.
+
+How much more complex are oncology studies vs. other complex protocols?
+
+Just curious as I'm considering switching to the oncology, but am concerned about the culture/WLB.
+
+Any thoughts?",20,,,,
+n2akfkk,2025-07-09,ClinicalResearch,comment,Comment on: Oncology vs. Other Studies...,"Oncology is the most difficult. Once you've mastered that, you can do anything.",48,,,,
+n2ati8i,2025-07-09,ClinicalResearch,comment,Comment on: Oncology vs. Other Studies...,"All of my clinical research experience is oncology. I love it. It is hard and complex, but it is the most rewarding work I’ve ever done.",12,,,,
+nknnx80,2025-10-21,ClinicalResearch,comment,Comment on: New grad trying to go into clinical research...,"I'll give you my thoughts as someone who sees many new graduates come through as In-House CRAs at the CRO I work at, a lot struggle even with research experience because of the constant deadlines, different style of communications from project teams, and high workloads with little flexibility amongst other things so your CV kind of needs to show employers you can handle that.
+
+Your CV also doesn't indicate knowledge of ICH-GCP other than performing IRB/IEC submissions. So I'd recommend downloadi",10,,,,
+1hqnf4b,2024-12-31,ClinicalResearch,post,Are mistakes inevitable in clinical research especially with data entry? How do you define a “huge mistake?”,"Hi all,
+
+I’m a Clinical Research Data Assistant, and I’ve been reflecting on the nature of mistakes in our field, particularly regarding data entry errors. 
+
+My coworker, a Nurse Research Coordinator, believes that mistakes are catastrophic, which (I disagree with to a certain extent) makes me wonder:
+	•	Are mistakes in clinical research inevitable, especially given the complexity of protocols and the volume of data we handle?
+
+	•	What are some examples of what you’d consider a ‘huge mistake’ ve",59,,,,
+m4qzplv,2024-12-31,ClinicalResearch,comment,Comment on: Are mistakes inevitable in clinical research espec...,"Of course mistakes are inevitable. 
+
+I would consider something that directly put patient safety at risk to be a “huge mistake”. Eg dosing errors or eligibility issues. This may be an unpopular opinion, but I’d put ICF/HIPAA issues on the next tier down. 
+
+When they happen, learn from them, understand why they occurred, and be willing to discuss how processes and workflows could be updated to prevent them from occurring again. Always be open about mistakes with your manager and your CRA so that ",87,,,,
+m4r1m0o,2024-12-31,ClinicalResearch,comment,Comment on: Are mistakes inevitable in clinical research espec...,"Data entry is never a huge mistake, unless it's some form of fraud. The CRA is going to review data entry and issue queries for corrections.
+
+Huge mistakes are related to eligibility, safety, informed consent, etc.",59,,,,
+m4qzqzd,2024-12-31,ClinicalResearch,comment,Comment on: Are mistakes inevitable in clinical research espec...,"Human beings make mistakes. When it happens in clinical research, sometimes a mistake is easily corrected and sometimes it’s not. If your coworker thinks all errors are catastrophic they lack perspective.
+
+For example: an error in drug dosing that leads to adverse events for a subject is a big huge deal. An error in data entry that is caught and corrected before anything is done with that data is simply an error.
+
+Hit enter too soon: we may need to create documentation related to errors and some",14,,,,
+m4r1yqe,2024-12-31,ClinicalResearch,comment,Comment on: Are mistakes inevitable in clinical research espec...,"Mistakes are expected, to a varying degree. Sites that have ZERO error corrections or deviations often find themselves receiving additional scrutiny because this can sometimes suggest that someone is cooking the books.
+
+Your coworker sounds overly dramatic.
+
+Mistakes happen. They are absolutely inevitable. It’s how you mitigate them that matters. Having good workflows definitely helps. Internal cross-checking, double data entry, QA/QC, and regular internal audits all help. A second, independent,",31,,,,
+1ja7msi,2025-03-13,ClinicalResearch,post,Clinical Operations Supervisor | Open for Remote and Outsourced Opportunities,"Heyya!👋 
+
+I’m a Clinical Operations Supervisor based in the Philippines, looking to be outsourced by companies in need of expertise in clinical research operations, compliance, and data analytics.
+
+With years of experience handling large-scale studies (hundreds of trials) across various therapeutic areas, including metabolics, oncology, and WTC studies, I have collaborated with top sponsors such as Pfizer, AstraZeneca, Novo Nordisk, Proskauer Rose LLP, and more across the USA and Europe.
+
+My exp",0,,,,
+lx4b211,2024-11-14,ClinicalResearch,comment,Comment on: CV HELP PLEASE!...,"Remove objectives/narrative up top and huge chunks of negative space. Find free ICH-GCP training and add that to your skills. 
+
+ACRP offers a free training in clinical trial basics: https://acrpnet.org/learning/courses/introduction-clinical-trials
+
+(FYI, ACRP and SOCRA are the only widely recognized certifying organizations and you need thousands of work hours to be certified through them. Don't waste your money on other programs.)
+
+EDIT: Just noticed you're in Europe, I think? There are a few E",1,,,,
+lx566cf,2024-11-14,ClinicalResearch,comment,Comment on: CV HELP PLEASE!...,"Apreciate the advice! I will check out that training.
+
+Yes I'm in Europe and mostly  applying to european roles, since most american based roles the companies don't provide sponsorship so thanks for the heads up :)",1,,,,
+mqiomh0,2025-05-04,ClinicalResearch,comment,Comment on: Start-up is too academic??? A rant....,"As someone who’s having a lot of similar issues at their own start up, I think this is just the start up problem. 
+
+A lot of startups aren’t started by people with actual industry knowledge - or they’ll have worked in a very specific pillar/niche and not really understand that there’s still tons they don’t know. Just wait until you get the timelines … my CEO thought we’d be able to open >20 sites in Q4 ‘24 (oncology), then got mad we didn’t hit our site activation or enrollment target for the ye",32,,,,
+mqjl4l4,2025-05-04,ClinicalResearch,comment,Comment on: Start-up is too academic??? A rant....,I am working as a site coordinator on an industry trial. The sponsor is a relatively new biotech company and they don’t seem to understand the basics. They didn’t know I couldn’t look in patients’ charts until consent was signed. They have optional studies but don’t provide a space in the ICF to opt in or out of those. It’s been an experience so far.,14,,,,
+mqjezrj,2025-05-04,ClinicalResearch,comment,Comment on: Start-up is too academic??? A rant....,"Totally get your frustration. Coming from the sponsor side, you know how critical compliance is—especially with the FDA in the picture. But at a startup full of academic folks, that perspective can feel foreign. You likely came off “too strong” only because you understand the stakes—and they don’t yet. Trust takes time, and you haven’t even had the chance to show your value.
+
+Don’t get frustrated. What you flagged may save them later, and when it does, they’ll remember who raised the concern. In",5,,,,
+1hif625,2024-12-20,ClinicalResearch,post,What did you get this week as holiday gifts?,I got a bunch of 9-month-old queries answered by a site and two protocol amendments.,62,,,,
+m2z62gh,2024-12-20,ClinicalResearch,comment,Comment on: What did you get this week as holiday gifts?...,I work on the Sponsor side and we got a stupid video clip…essentially nothing 🤨,29,,,,
+1jmpldy,2025-03-29,ClinicalResearch,post,How do you ensure consistency when writing clinical trial designs,"Hi everyone,
+
+At my therapeutics company, we have multiple teams working on drafting a clinical trial protocol (safety, biostatistics, Clinical ops etc) and this document gets passed around a lot, people make changes in the earlier part of the document that changes parts later on that they don’t amend. Basically everyone works on silos and no one talks to each other unfortunately. So there becomes a lot of consistency issues, edits that are redundant etc.
+
+Do you guys face similar issues? How do",2,,,,
+mkekvgk,2025-03-29,ClinicalResearch,comment,Comment on: How do you ensure consistency when writing clinica...,"This is why having medical writers is important. It's also why having policies on who is responsible for authoring or reviewing all the different protocol sections is important.
+
+At my company, certain protocol language is locked (only the medical writer can edit it directly). The medical writer is also responsible for hosting protocol writing meetings, usually once or twice a week, where all the key authors join and we all go through each protocol section together and any comments or questions ",12,,,,
+mkekvqz,2025-03-29,ClinicalResearch,comment,Comment on: How do you ensure consistency when writing clinica...,It's a responsibility outside the clinical study team to align across protocols and compounds,2,,,,
+1oae211,2025-10-18,ClinicalResearch,post,Dropped from life-saving Phase 3 trial due to site scheduling error — desperate for compassionate use or Right to Try guidance,"**UPDATE:** After reading the protocol doc found on the EU clinical trials site, it has become clear to me that the site had not read the protocol closley AND the dosing schedule wasn't clarified. It does say that if a paitient is after the dosing window, the dose must be skipped. The document also does not indicate that epineprhine and benadryl are strictly prohibited (actually doesn't mention the use of either of these at all). However, I was told that this would disqualify me from the study a",61,,,,
+nk8z8gh,2025-10-18,ClinicalResearch,comment,Comment on: Dropped from life-saving Phase 3 trial due to site...,"I am surprised that the sponsor didn’t allow an out of window dosing. My site has gotten plenty of deviations for out of window visits. You cannot predict inclement weather or a patient deciding to take a month long vacation last minute.   
+
+For expanded use you need consent from the patient, approval from the physician, IRB, sponsor, and FDA. Unfortunately the sponsor has a right to decline and is under no obligation to provide access. And even if the sponsor were to approve, the IRB or FDA may",104,,,,
+nk8zxtf,2025-10-18,ClinicalResearch,comment,Comment on: Dropped from life-saving Phase 3 trial due to site...,"I would ask your physician/the site to contact the KOL for the study and/or SteerCo and make the case for compassionate treatment to them. They’ll have the most pull with the sponsor. If you’re talking directly to the sponsor (which it sounds like you might be as you mentioned the CMO) I’d try to get someone on the project team - medical monitor, clinical trial/project manager, etc. as they may be able to make the case more at a program (study) level. 
+
+If this is a small company, they may simpl",31,,,,
+nka2kxr,2025-10-19,ClinicalResearch,comment,Comment on: Dropped from life-saving Phase 3 trial due to site...,"This is so confusing. Why didn’t they allow you to take the dose outside of the window, and mark it as a protocol deviation? There is no other more common protocol deviation..",20,,,,
+nk8yotd,2025-10-18,ClinicalResearch,comment,Comment on: Dropped from life-saving Phase 3 trial due to site...,"Sorry this happened to you. Which biologic or mechanism of action is it? If you don't know that, do you know the sponsor company. I just want to look at the drug so I can get a sense of their expanded access program(s). It could be that they only have expanded access for some diseases.
+
+Also, have you talked to your physician(s) about this?",8,,,,
+nkbbe4c,2025-10-19,ClinicalResearch,comment,Comment on: Dropped from life-saving Phase 3 trial due to site...,"Is the study still enrolling? See if you can enroll at another clinic, even if it means you have to travel a little further to get there. See if they can reimburse for travel if needed. Exhaust all options. I’m shocked to hear that sponsor did not allow you to continue because I have worked with sites who have noncompliant patients all the time and it’s a headache to keep up with them but the sponsor will not let us give up on them. Your study physician should hounding the medical monitor on you",7,,,,
+1omg1a9,2025-11-02,ClinicalResearch,post,Does your Site have their own PD Log? Or plan to implement it?,"All CRAs fill out a PD Log for their sites, which the sites then sign and file in their PD Log section. But do you have your own too?
+Sometimes the sponsor reeeally f**ks up and you can't seem to find it in the CRA-provided PD Log 🤔(or they disappear in the final version🤔🤔).
+
+
+GCP E6 R2: 4.5.3.
+The investigator, or person designated by the investigator, should document and explain any deviation from the approved protocol.
+
+GCP E6 R3: 2.5.3 
+The investigator should document all protocol deviation",9,,,,
+nmp06in,2025-11-02,ClinicalResearch,comment,Comment on: Does your Site have their own PD Log? Or plan to i...,"I’ve never had a CRA fill out any PD log for any of my sites, I don’t think that’s the norm in my therapeutic area. CRAs will point out deviations we may have missed noting and have us document PDs, and we document any PDs that occur that we are aware of proactively. I think relying on CRAs doesn’t really make sense given most monitoring plans do not include full SDV.",34,,,,
+nmp1aco,2025-11-02,ClinicalResearch,comment,Comment on: Does your Site have their own PD Log? Or plan to i...,"Uh what? No, the CRAs do not fill out a PD log for us. We maintain our own CTMS which includes a deviation log for each study. 
+
+The CRA provides a list of any deviations they are documenting in their fu letter, which we would certainly review and respond to as needed, and would reconcile against our log.",13,,,,
+nmqmzzt,2025-11-02,ClinicalResearch,comment,Comment on: Does your Site have their own PD Log? Or plan to i...,"my understanding is: *everybody can contribute to the PD log*. That does not mean everybody has a log, I'd send my findings to PL or DM (\* sop dependent) and let them worry about it",3,,,,
+nmrtzxs,2025-11-02,ClinicalResearch,comment,Comment on: Does your Site have their own PD Log? Or plan to i...,"CRA’s don’t fill out PD logs for us. We have an individual log for each disease area which gets sent to quality, nursing lead and ops lead each month who collate and review each PD and escalate any deemed necessary to the wider CRF management team for review. Each PD is sent to the sponsor for severity assessment and this is documented on the log. The log for each study is filed in the ISF and is updated as PD’s are discovered. CRA’s can identify PD’s we’ve missed and ask us to log them but they",3,,,,
+1ocnhyx,2025-10-21,ClinicalResearch,post,Medical Record Common Practices - Unethical?,"Hi all, I haven’t been a CRA for very long but I do have a nursing background and I am seeing what appears to be an alarming and common occurrence at some of my sites. Curious if others are seeing this:
+
+Some sites (not all) will screen and enroll patients and have PI document eligibility via checklist or worksheet, but have very few medical records available. I’m talking 1-2 clinic visits from the PI, maybe a discharge summary, maybe an outdated med list. They collect a lot of medical history d",32,,,,
+ncgsuqy,2025-09-04,ClinicalResearch,comment,Comment on: everything needs to be done and everything is urge...,"My super power is checklists. You can create standard checklists for everything you need to do, from patient visits to data entry, then you check it off as you’re done. Then you don’t really need to double check everything. 
+
+Also - and this you’ll learn - but it’s clinical research. It’s not perfect. There will be deviations, missed labs or vitals, the major ones are a bigger deal but even then as long as it’s not habitual it’s largely fine. In most places it’s filed under the umbrella of “shit",92,,,,
+ncgtuqg,2025-09-04,ClinicalResearch,comment,Comment on: everything needs to be done and everything is urge...,"That's completely normal. It takes awhile to feel comfortable.
+
+You're going to have protocol deviations. Just make sure they are for out of window visits and not something that would affect the subject's safety. Everything else can be sorted. 
+
+Your PI probably doesn't want to fire you because it would be so hard to replace you. 
+
+My tips for managing things: don't worry about memorizing things, make your case report forms work for you. Write blood tests instructions on the CRF, write the order",34,,,,
+nch2o72,2025-09-04,ClinicalResearch,comment,Comment on: everything needs to be done and everything is urge...,"Hi! I’m an IRB analyst, so I assess PDs and AEs. Before that I was a site CRC. Please do not worry about PDs. As long as you’re not purposefully neglecting things or causing PDs it’s not going to be a huge deal. Missed labs and assessments happen all the time. Late labs and assessments happen all time. My advice is to always admit your mistakes and come up with a solid CAPA when you do make them. Don’t just say “I’ll double check I have the correct ICF before consenting a patient.” Say something",19,,,,
+nchnxvp,2025-09-04,ClinicalResearch,comment,Comment on: everything needs to be done and everything is urge...,"Others have covered the how to be organized aspect, but I want to add: don’t be afraid to say no and draw boundaries. Both with the sponsor and site staff. It took me years to realize that burning myself out by just constantly taking on more and more is unsustainable, and that unless you speak up and enforce reasonable expectations nothing will change. 
+
+I’ve had to reign in my PIs both on agreeing to too many studies at one time, over recruiting to trials at 5-10x the original estimate, and rei",10,,,,
+1lgw814,2025-06-21,ClinicalResearch,post,FDA Audit,"Program Manager here at a large academic institution. We were notified of an FDA audit this past week which will be occurring a couple weeks from now. It is an investigator-targeted inspection due to 2 serious, noncompliance reportable events for 2 different protocols. Both projects are industry sponsored and the sponsors have been notified. 
+
+1. Study 1
+- serious noncompliance as participant met exclusion criteria for drug but was not withdrawn from treatment even as disease progressed. Late do",56,,,,
+myzeug3,2025-06-21,ClinicalResearch,comment,Comment on: FDA Audit...,"I’ve been on both the monitoring and auditing side, and what the FDA often cares about most is whether the site is being honest, organized, and taking meaningful corrective steps. Sponsor monitoring reports are helpful, but you should still do your own review, especially around eligibility, informed consent versions, adverse event reporting, and PI oversight. Even if you don’t catch everything, show that you’re making a good-faith effort. A clear CAPA summary with dates and context can make a st",80,,,,
+myzqb5p,2025-06-21,ClinicalResearch,comment,Comment on: FDA Audit...,"Sounds like more than enough fodder to create a 483. That’s actually not a big deal, all things considered. What you’re describing might escalate to the level of disqualification of a clinical investigator. while this is irrelevant if this person retires, it’s still a serious reputational blow. The person does not want that (shouldn't want that), and their behavior blowing off the entire investigation is appalling, and really goes toward a disqualification.
+
+In addition to speaking with a sponso",19,,,,
+myzeaf8,2025-06-21,ClinicalResearch,comment,Comment on: FDA Audit...,"First things first. Expect findings, that’s normal.
+IPDs for patient remaining on treatment despite meeting excl. criteria on the surface seems bad. Is there documentation as to why these patients were left in the studies? Was it reported to the sponsor? If it was, there should be documentation on the sponsor side as to why the patients were not removed. Sometimes, it’s because patient is borderline for some exclusion criteria (bp, eGFR, etc.) but the PI feels the patient would still benefit fro",12,,,,
+1nnq43v,2025-09-22,ClinicalResearch,post,Are things any better on the inpatient side?,"I'm coming up on 4 years as a coordinator at an academic center doing non oncology studies. Before this I worked as a bedside nurse for over a decade. Lately, I've been finding myself increasingly frustrated with sponsor expectations when it comes to the timing of study assessments/interventions and what's considered a protocol deviation. 
+
+I'm starting to wonder if a higher acuity inpatient setting would be less picky since patient care is the priority and research comes second? Hope I'm wordin",6,,,,
+nfmi7t5,2025-09-22,ClinicalResearch,comment,Comment on: Are things any better on the inpatient side?...,"Inpatient is more stressful in my opinion, and I see staff turnover is worse on the inpatient side. You have to deal with issues after hours and clinical taking priority over research makes it a challenge to get the research done without deviations.",11,,,,
+nfmi5l3,2025-09-22,ClinicalResearch,comment,Comment on: Are things any better on the inpatient side?...,"No.  Generally speaking, there’s no ‘less picky’ protocols",5,,,,
+nfmlfty,2025-09-22,ClinicalResearch,comment,Comment on: Are things any better on the inpatient side?...,"Hi, I was a clinical nurse for 4 years and now work in an academic ICU research setting. I think it's super context/study dependent. If the protocol was designed thoughtfully in collaboration with someone who has actually done research on the ground, I think those tend to have a bit more built in room. A protocol is sort of like a law, imo. There's the letter of the law, the spirit of the law, and sometimes things are up to judgment depending on wording and definitions in the protocol
+
+
+Unrealis",3,,,,
+ng571v6,2025-09-25,ClinicalResearch,comment,Comment on: Are things any better on the inpatient side?...,"In my experience (caveat this is rooted in exp in all phases of oncology & phase I healthy volunteer), the phase of the study is more likely to have the biggest impact on type of deviations you’ll see & protocol flexibility. 
+
+
+Phase I/II oncology (& for sure phase I HV) the study assessments must be more precise and therefore deviations are tied to nominal time points. 
+
+
+Phase III/IV oncology, I found that study assessments had larger windows and weren’t typically nominal (I.e time points were",1,,,,
+n9z4rhh,2025-08-21,ClinicalResearch,comment,Comment on: Rant : I wish other CRA could takeover this proble...,"I am lucky to work with PIs who appreciate the complexity of my role. We own our mistakes and really appreciate almost all of our CRAs. Only 1 or 2 that we’ve had were embarrassingly unfamiliar with their studies and thankfully didn’t last long with their respective CRO. 
+Let’s face it, the research world regardless of the side of the fence you work on, requires stamina, attention to details and appreciating each others role sharing same end goal.",10,,,,
+n9ytadh,2025-08-21,ClinicalResearch,comment,Comment on: Rant : I wish other CRA could takeover this proble...,"Wow, that’s a lot to carry, and you’re absolutely right to be exasperated. You’re dealing with a site that’s not just sloppy, it’s actively resisting oversight while pretending these problems “just happen.” That’s a dangerous combination in clinical research. State the deviation, and state what you asked the site to do. And make a note of PI lack of response. Try to keep everything factual and audit-ready on your end. This will save you. Rather than retraining, have the site submit the CAPA plan",12,,,,
+1le1whh,2025-06-17,ClinicalResearch,post,ClinOps Intern Project Ideas,"Hi all, I work for a sponsor as a Sr. CTA, and I was wondering if anyone has some bright ideas for a summer project for our incoming intern that I am overseeing. ",1,,,,
+myd881s,2025-06-17,ClinicalResearch,comment,Comment on: ClinOps Intern Project Ideas...,"TMF. Everyone hates it but everyone needs it. 
+
+Seriously though, the TMF will help them understand this major deliverable and look at all aspects of trials if they are sharp enough.",5,,,,
+mydzpzp,2025-06-17,ClinicalResearch,comment,Comment on: ClinOps Intern Project Ideas...,"Have them do an analysis of the protocol deviations on your study and compare with other relatively similar studies in your program or at other sponsors. Might require a bit of research but should be relatively simple. I’m talking about rate of PDs, major/important PD per patient, overall amount of PDs. This is something the wider team will find interesting too.",1,,,,
+1lhat7s,2025-06-21,ClinicalResearch,post,SOCRA CCRP Exam Timeframe Tips,"Hi everyone,
+
+I'm currently studying for the CCRP exam through SOCRA and have noticed some convenient little trends in reporting timeframe, so I wanted to share in case it helps someone. This is by no means complete, and feel free to add to this or correct me if I'm wrong! I don't want to misinform, just want to make memorization a little easier(:
+
+* Generally, if the FDA needs to report/submit something, it tends to have **30 days** to do so
+* Generally, if something is done to a research subje",6,,,,
+n2afmeq,2025-07-09,ClinicalResearch,comment,Comment on: SOCRA CCRP Exam Timeframe Tips...,"Wait, do you mean there’s 30 days for the sponsor to submit to the FDA?",1,,,,
+n80pczx,2025-08-10,ClinicalResearch,comment,Comment on: SOCRA CCRP Exam Timeframe Tips...,I think the post is discussing the 30-day timeline to FDA approval or FDA taking some action like a clinical hold. For instance when IDE is submitted for a significant risk device the FDA has 30 days to reply.. if they do not reply it is assumed to be approved and this study may begin. Worth mentioning since I went down the ID pathway that the IRB axis sort of a surrogate for the FDA and the initial determination of what is an NSR. If sponsor submits via investigator to IRB as non-significant ri,1,,,,
+meqx76v,2025-02-25,ClinicalResearch,comment,Comment on: nightmare sponsor advice...,Small biotech filled with employees never involved in clinical research?,55,,,,
+mes58jm,2025-02-25,ClinicalResearch,comment,Comment on: nightmare sponsor advice...,"You are not alone… I received the same complaint from my sponsor (“it created a lot of work for us”). I’m getting slammed for the agenda, for the slides, for all the reporting processes, but things are getting done. They included: “its not enough that you send us the request with a due date in a week (or two), we need to see way in advance when you will send us what and what will be the due date. And there doesn’t seem to be any place we can look at it.” But it really caught me off guard when PM",18,,,,
+metlq8n,2025-02-25,ClinicalResearch,comment,Comment on: nightmare sponsor advice...,I have a sponsor that collects protocol deviations like they are trying to catch Pokemon.,9,,,,
+mes7h4d,2025-02-25,ClinicalResearch,comment,Comment on: nightmare sponsor advice...,"The nightmare of living in bizarro sponsor world!! Find an ally at the sponsor end and go back channel communication, it helps give you a clear direction what is going on with them internally that maybe weird. I used to ask who is the key decision maker i need to lurch on here but in a nicer way. Then at worst I would remove myself from the line of fire and let the Program Director communicate with sponsor with me on CC. sending positive vibes",8,,,,
+mtxlo7g,2025-05-23,ClinicalResearch,comment,Comment on: Best practices for mid-study DOA task updates???...,"What do the regulations say about the requirements of using a DOA log and what type of responsibilities that have to be delegated?
+
+Fun fact: once had a site who was inspected by the FDA. They could not produce a delegation log. This was NOT a finding because the PI could verbally explain what tasks his team performed and prove they were sufficiently trained to do those tasks, which was sufficient enough for the inspector. The protocol did not specify the requirement of a delegation log. The reg",12,,,,
+mu38kkd,2025-05-24,ClinicalResearch,comment,Comment on: Best practices for mid-study DOA task updates???...,"While that is true, it will 100% be an audit finding regardless of what is stated in the Protocol every time during a Sponsor or CRO audit that doesn't involve the FDA. You don't want an auditor (even though they aren't FDA) to find every single site's DOA on a study is missing details because the template is poor. That would make the auditor hunt for other templates provided to the sites to see if they follow SOPs/Processes that the CRO or Sponsor says they are following.",3,,,,
+1ka4uw4,2025-04-28,ClinicalResearch,post,Source Document Identity Form and Site's local templates,"Moved from a large CRO where there is a process for everything and anything, to a smaller but well established and specialised CRO.
+
+From my previous experience, the use of SDIF was mandatory for all sites, while currently none are in place on the studies I work on (same Sponsor).
+
+The protocol language is generic and of course doesn't go beyond the statement that the source data will either entered in EDC directly or transcribed from paper.
+
+The Sponsor instead decided to use a generic SIV slid",2,,,,
+mpmdgvh,2025-04-29,ClinicalResearch,comment,Comment on: Source Document Identity Form and Site's local tem...,"Thank you for your reply! The following sections made me think that perhaps we should have additional document in place, as we do have plenty of data that is directly entered into EDC.
+
+B. 14.1 Specification of data to be collected and the method of its collection. Where necessary, additional details should be contained in a clinical trial-related document.
+
+B.14.2 The identification of data to be recorded directly into the data acquisition tools (i.e., no prior written or electronic record of d",1,,,,
+mpozt38,2025-04-29,ClinicalResearch,comment,Comment on: Source Document Identity Form and Site's local tem...,"B. 14.1 - this is met by the protocol stating what assessments are to be done and by mentioning the use of an EDC.
+
+B. 14.2 - same as above, and meant for things like ePRO use, which the protocol will specify.
+
+C 2.4 - this can be met by saying the source is maintained at the site via binders/EMR, and at sponsor via EDC. Doesn’t need to be super specific. Also often mentioned in the protocol.
+
+Again, ICH are guidelines that use “should” a lot, not “must.”",2,,,,
+n2kb43n,2025-07-11,ClinicalResearch,comment,Comment on: AMA - Executive Director of Clinical Affairs in Me...,"Why are sponsors (big/small) AND vendors (CRO/smaller vendors) never realistic or transparent regarding timelines, costs, issues, etc. Has it always been this way?",30,,,,
+n266jqq,2025-07-09,ClinicalResearch,comment,Comment on: I’m an Executive Director of Clinical Affairs in M...,"One question i have - for protocol development, do you use outside sources?  I have been in this industry long enough and have seen good and bad protocols.  I have a clinical drug trial going on right now looking at Alzheimer's patients and its an anti-amyloid trial.  They decided to do all assessments remote and on tablets - none of the subjects can understand how to work these tablets and the data collection is an absolute mess.
+
+I have been helping with protocol development for studies for ye",7,,,,
+mz50zfe,2025-06-22,ClinicalResearch,comment,Comment on: Clinical Research Coordinators: I Need Your Help!...,"Former CRC current CRA here. 
+
+I see three issues: 
+
+1) Using this may violate the CDA / other confidentially requirements… These are confidential proprietary documents 
+
+2) If something were to be done wrong because of this tool it would almost certainly trigger a QI and CAPA. The obvious preventative action would be ‘stop using the chat bot’
+
+3) Sponsors aren’t going to like it because there are already staff assigned to the project who can answer site staff questions. 
+-
+
+Good luck though! Th",73,,,,
+mz53iiu,2025-06-22,ClinicalResearch,comment,Comment on: Clinical Research Coordinators: I Need Your Help!...,I would also repost this with key parts redacted. I can figure out the protocol and sponsor by your screenshots. She’s technically shared proprietary info with you and now Reddit. I don’t think anyone would come after her but just a suggestion.,36,,,,
+mz54gnt,2025-06-22,ClinicalResearch,comment,Comment on: Clinical Research Coordinators: I Need Your Help!...,"No. A) this isn’t secure, and b) I don’t trust programs enough for things like this. AI gets things wrong CONSTANTLY: can you imagine having it spit out preparation details for a vaccine and it accidentally says to use a 18g needle for admin and not a 21g or 23g? Ouch.  
+
+ETA: I understand protocols can be long but they aren’t difficult to decipher. Everything is laid out in sections; there’s really no need for something like this as long as a person can read and use common sense.",39,,,,
+mz5h3c4,2025-06-22,ClinicalResearch,comment,Comment on: Clinical Research Coordinators: I Need Your Help!...,"Not really, ctrl + f would do the same and take less resources. The study documents are confidential so they shouldn’t be fed to any chatbot. If anything in the protocol is unclear, she should ask her CRA or directly medical monitors.",17,,,,
+1jqlwsc,2025-04-03,ClinicalResearch,post,Advice with non-responsive site monitor,"Burner for obvious reasons but I’m the lead for a Phase 3 trial and I’m dealing with a non-responsive monitor. I feel like we need a lot of oversight because of the complicated protocol, IP and subject population. We opened almost a year ago and our monitor has not made an in-person visit once, not even for SIV. We’ve screened a ton and even exceeded our enrollment goal. They’ve had two remote visits and someone else covered the third. They were supposed to have completed a remote visit early la",13,,,,
+ml8nx34,2025-04-03,ClinicalResearch,comment,Comment on: Advice with non-responsive site monitor...,"See if the site care partner can put you in contact with someone. As a CRA who has done a ton of clean up/ catch up work for CRAs that did absolutely nothing, the earlier this gets addressed the better. Definitely don’t leave it alone, adequate monitoring is needed here, especially you mentioned that it’s a complicated protocol. There should be a CTM, has anyone else ever emailed you from the CRO regarding the study? You can try to get CTM contact info from them",12,,,,
+ml7vxtb,2025-04-03,ClinicalResearch,comment,Comment on: Advice with non-responsive site monitor...,"Do you have contact information for anyone else like the ctm? Escalate your concerns to whomever you can as it’s very weird you’ve only had remote visits, especially for a SIV. The monitoring schedule should also have been shared with you at the SIV. Is the site partner from the sponsor? Ask that they escalate your concerns to the sponsor clinical team. I’m a sponsor ctm and if a site reaches out directly or through the site partner/MSL, we take it very seriously because we know that means the s",10,,,,
+1nqy9ad,2025-09-26,ClinicalResearch,post,"In your experience, what is the optimal number of studies a PI can actually handle properly?","I have worked in sites where a PI will have no more than 3 studies. Meanwhile, another site has a PI with 8-10 trials. I understand that there are different medical areas/indicitations that are studied, and phases of a trial. But what do you believe its the number of trials a PI can handle and be par to standards and regulations?",10,,,,
+ngb1qcs,2025-09-26,ClinicalResearch,comment,"Comment on: In your experience, what is the optimal number of ...","Depends on the PI and the protocol. Unfortunately, I've seen plenty incapable of handling one... 😱",12,,,,
+1nq3vlr,2025-09-25,ClinicalResearch,post,One ICF contradicts Another ICF,"What are the steps to take for one involved party (site/CRO/Sponsor) if one ICF contradicts another ICF of the same study?
+eg, The Main ICF mentions that the patient ID will never be linked to personally identifiable information outside the study site. But the VCT (verifiedclinicaltrials.com) ICF requires them to consent to share the linked patient ID and PII for their services (requested by the sponsor).
+It doesn't make sense from my perspective. Or does the optional ICF outweights the Main ICF",3,,,,
+ng3veaz,2025-09-25,ClinicalResearch,comment,Comment on: One ICF contradicts Another ICF...,"if your site requires the use of VCT, you should have negotiated parallel language in the main study ICF.  Sponsors aren’t responsible for knowing site policies and procedures, hence why it’s not in the study main ICF.",10,,,,
+ng9ksbm,2025-09-26,ClinicalResearch,comment,Comment on: One ICF contradicts Another ICF...,"You're EU-based, right? 
+I cannot tell if you're site, CRO or sponsor... 
+
+
+If you're site: ask your CRO/sponsor. Maybe it was an oversight, maybe they cleared it with legal/DPO and have a reason.
+
+
+If you're CRO, you ask the sponsor or whoever internally is responsible for the ICFs, particularly data privacy sections.
+
+
+Honestly, it should be easy to modify the Main with ""...unless you separately consent to share this with VCT"", and who knows, that might be in your next ICF amendment.
+
+
+Whether",3,,,,
+ng3w7nc,2025-09-25,ClinicalResearch,comment,Comment on: One ICF contradicts Another ICF...,"However, if the protocol and sponsor require VCT, then the icfs should align or the main should reference the vct one",3,,,,
+ng3w9dy,2025-09-25,ClinicalResearch,comment,Comment on: One ICF contradicts Another ICF...,Thanks for the response! The sponsor required the use of VCT. How can a site negotiate parallel language if they only receive the ICF after the IEC approval?,1,,,,
+ng9nchk,2025-09-26,ClinicalResearch,comment,Comment on: One ICF contradicts Another ICF...,"appriciate your response! Yes EU...
+I'm just confused on who would get the finding in an inspection (cause the IEC approved it that way multiple times with all relevant information provided)",1,,,,
+muy5cei,2025-05-29,ClinicalResearch,comment,Comment on: PI “oversight”...,"Don’t protect your PI. Patient safety could be at risk. Let your CRA know, they can let the sponsor know and trigger an oversight visit without dropping you in it",24,,,,
+muxuxbt,2025-05-29,ClinicalResearch,comment,Comment on: PI “oversight”...,"Report it to your monitor, please! Not doing the bare minimum by reading the protocol, especially the I/E criteria, is VERY concerning. It’s not “his” way it’s just the “wrong” way.",15,,,,
+muxlh41,2025-05-29,ClinicalResearch,comment,Comment on: PI “oversight”...,"I'm a QA/QI person primarily in oncology. I am also a hard-ass about oversight. My first thougth when I read your PI refuses to read the protocol is ""potential safety violations- report his ass.""",8,,,,
+1m95us3,2025-07-25,ClinicalResearch,post,Is your IRB flakey?,Just wondering if it’s just this particular irb or if it’s something that occurs throughout the industry? I’ve called/emailed asking questions on our protocols and lately I can’t get anyone to call me back or send an email. Like I know our industry is in a funk but it’s ridiculous to not get a response for 3 weeks. ,2,,,,
+1lol40x,2025-06-30,ClinicalResearch,post,Am I trippin? Question about Health Information Disclosure Authorizations,"Okay- so I’ve talked to my CTM and I’ve talked to a SC in academic clinical research. None of us understand the line of PHI collection and sharing  in subject charts. 
+
+Background: 
+- global trial clinical trial doesn’t require EMR review in US
+- PIs are part of professional research clinics (not hospital nor health care setting) therefore MH from PCP is not requires
+- medical history is collected verbally from subjects
+
+ICF- subjects sign an authorization to disclose PHI but authorization but d",2,,,,
+n0o8h8q,2025-06-30,ClinicalResearch,comment,Comment on: Am I trippin? Question about Health Information Di...,"I’m a little confused—are you saying the site is keeping this info in their subject charts at the site? If so, they should have everything in there (DOB, name, etc)—gotta be able to prove these are real patients and all. Or are you saying they uploaded patient DOB and MRN to a central reader? They should be redacting before they do that. But they should have the full unredacted info available in their own charts for review by monitor or sponsor or auditor if needed.",4,,,,
+1l1f7nm,2025-06-02,ClinicalResearch,post,Delegation log for Sub investigators that are doing only standard of care procedures,"Hello,
+I have one question, if the sub-investigators that are doing only some procedures required by protocol, is it mandatory for them to be on the delegation log? Do you know a written document that specifies this?
+Thank you so much! ",4,,,,
+mvllh84,2025-06-02,ClinicalResearch,comment,Comment on: Delegation log for Sub investigators that are doin...,"I’m a bit confused because in your title you say they are only doing SoC, but your text says they are doing some procedures required by protocol. Anyone doing only SoC procedures wouldn’t need to be listed on the protocol, but if the site has designated these people as sub-I’s, then yes they would need to be on the delegation log. I don’t know if there’s any document that says that explicitly, but it’s all a part of PI oversight. In ICH-GCP E6 R3, sections 2.3.1 - 2.3.3 are probably most applica",11,,,,
+mwjauql,2025-06-07,ClinicalResearch,comment,Comment on: Delegation log for Sub investigators that are doin...,"Food for thought, sometimes protocols have small differences in the way SoC procedures should be done, for example an ECG in triplicate, or vitals performed 5 minutes prior to IP dosing. If that's the case, then absolutely they should go on the DOA since they would need to document they've been protocol trained. Regardless though, if they assume the Sub-I role/title, they should go on the DOA since they will also be listed on the FDA 1572.",1,,,,
+1ks7vic,2025-05-21,ClinicalResearch,post,CFR Compliant Signature Questions,"Hi Everyone! I just have a few questions around the CFR compliant signatures piece. 
+
+One of my sites has completed docu-sign esignatures for their protocol signature page, IB, and CVs. It provides the audit form, who sent it, where it was sent to, and when they signed. However, it does not include the reason for signature. Additionally, the site completed wet-ink for the financial disclosure forms, but it appears to be pre-filled by the study coordinators and just signed by the investigators. A",1,,,,
+my8t93x,2025-06-17,ClinicalResearch,comment,Comment on: Clinical Science Specialist - is this similar to C...,Not similar to a CRA. This looks to be more protocol development and scientific oversight.,2,,,,
+1ks2k1a,2025-05-21,ClinicalResearch,post,Consolidating SAE tickets,"I've recently had some experience with a sponsor asking us to consolidate CTEP AERS tickets for SAEs and am curious if others have. Essentially since the events associated with the tickets all occurred during a given cycle, we have been asked to consolidate them into one ticket and then ask CTEP to remove the originals. Some of the CRCs I've worked with have found this questionable since the events in question are often not linked to one another-the only thing they have in common is occurring du",1,,,,
+mtihrbv,2025-05-21,ClinicalResearch,comment,Comment on: Consolidating SAE tickets...,"Unfortunately, this is a hard line with NCI. The Cooperative Groups have to follow NCI rules, regardless of how nonsensical they are. Using one single ticket for multiple SAEs doesn’t make a lot of sense, particularly for patients in follow-up or when a patient has multiple SAEs in a cycle that are completely unrelated to each other. But that’s what NCI demands. 
+
+When the Rave/CTEP-AERs integration became mandatory a few years ago, so did the one ticket per cycle rule. You’ll see some exception",3,,,,
+1iw4ffg,2025-02-23,ClinicalResearch,post,First investigator meeting advice,"I've been a CRC for going on 4 years, but have never attended an in person investigator meeting. All that's going to change this weekend though!
+
+I've been reviewing the protocol and have a few questions/clarifications I'm hoping to ask.
+
+In terms of outfits, I'm planning to wear business casual at the welcome dinner and meeting the following day.
+
+My main question is what do people bring to the meeting itself? Should I be bringing my laptop/charger or a notebook/pen? A water bottle? Will I look",11,,,,
+1nby2dy,2025-09-08,ClinicalResearch,post,I missed a prohibited medication,I’m a CRC with 18 months experience and screened and enrolled a patient last week. No sponsor eligibility pack was needed to be sent so it all looked golden from our end. First CRA monitoring visit this week they saw the patient was taking a prohibited medication which is an EXC criteria although it’s such a common conmed which is I why I didn’t pick it up. I had PI sign off eligibility but should have shown a list of them all or something. Honestly I know I’m burnt out and had two other screeni,101,,,,
+1ntj7if,2025-09-29,ClinicalResearch,post,It’s a little quiet,Just finished study start up and waiting to enroll patients. It’s a complicated eligibility criteria so we’re not enrolling as quickly as I thought we would.Because of that it’s a little quiet. Is this normal?,3,,,,
+ngu03z6,2025-09-29,ClinicalResearch,comment,Comment on: It’s a little quiet...,"I would recommend that you take the quiet time to make sure all of your start-up documents have been 100% filed. If you're at a CRO go through some of your audit readiness or compliance checklists. If no enrollment persists start speaking with sponsor or KOLs about additional recruitment efforts, and have a plan in place for site refresh training so all of the knowledge for SIV is not lost.",26,,,,
+nguacq6,2025-09-29,ClinicalResearch,comment,Comment on: It’s a little quiet...,"coming from mostly small, oncology sites: not abnormal. we'd try to have a couple potentials identified as we neared SIV, but we would be fully transparent with sponsors from the beginning that it's unlikely will enroll within the same week as an SIV (or even, month. MAYBE a screening visit).
+
+it mostly depends on enrollment targets both on-site and globally, is it competitive enrollment, etc. and just generally how niche the study is. as long as you set expectations with all parties involved.",6,,,,
+ngu11cx,2025-09-29,ClinicalResearch,comment,Comment on: It’s a little quiet...,"Can you clarify - are you at a site or a CRO? As well, what indication?",3,,,,
+1m183eq,2025-07-16,ClinicalResearch,post,Inclusion/Exclusion criteria,"Dears,
+
+May I ask what inclusion/exclusion criteria protocols you worked on had to be used in the event of operational reasons prevented patients to go ahead in the trial? e.g. if patient signs the ICF and all assessments are performed and patient is eligible for dosing and treatment does not reach site in time and patient have to be screen failed. OR patient signs ICF, screening procedures cannot begin and screening window is exceeded. 
+
+  
+I have seen usually protocols does not have such inclu",4,,,,
+n3f2azl,2025-07-16,ClinicalResearch,comment,Comment on: Inclusion/Exclusion criteria...,"Hey!, Most protocols don't list inclusion or exclusion criteria for operational problems like delays in IMP delivery or missed screening windows. It’s a grey area that sites run into often.
+
+In cases like a patient signing the ICF and being eligible but not dosed because the drug didn’t arrive in time, the site usually has to mark the patient as screen failed. Same goes if the screening window is missed before procedures start. These are not medical screen failures, but operational ones.
+
+What u",7,,,,
+n3gytkc,2025-07-16,ClinicalResearch,comment,Comment on: Inclusion/Exclusion criteria...,"Is this a CAR-T study? 
+
+If there isn’t an option for “Other”, then the sponsor should provide guidance. 
+
+If it’s an ongoing problem, not having IP on site prior to screening window closure, then they might consider implementing a change to IRT or EDC to include that option. 
+
+Just keep the documentation from the sponsor regarding guidance on what option to select. Refer the inspector to that.",2,,,,
+n3rslfz,2025-07-18,ClinicalResearch,comment,Comment on: Inclusion/Exclusion criteria...,technically PI can treat subject anyway and document it as a PD. And then subject continues on TX anyway lol,0,,,,
+n3ffjf5,2025-07-16,ClinicalResearch,comment,Comment on: Inclusion/Exclusion criteria...,"Thank you for your comments. 
+
+Unfortunately, the database does not have ""Other"" as an option because it does not match protocol. And companies will not prefer to put operational reasons as one of the Inc/excl criterion as operational issues because no one thinks about it and ready to discuss or may be it shows like a weakness in the processes. 
+
+When it happens in reality, and site comes back and ask study team which option to select, in majority of cases, it's wrong option they are asked to se",1,,,,
+n4ax2cs,2025-07-21,ClinicalResearch,comment,Comment on: Inclusion/Exclusion criteria...,"Thank you. Not restricted to CAR-T or any therapeutic area but overall. There is no provision in protocols to have an option of ""operational reasons"" as one of the screen failure reasons. Other I/E options do not match.",1,,,,
+mnocb87,2025-04-17,ClinicalResearch,comment,Comment on: Act Your Title...,I recently had to remind my PM of the eligibility criteria….. that was fun.,15,,,,
+mnu7vry,2025-04-18,ClinicalResearch,comment,Comment on: Should I be worried about the possible IRB ramific...,"Sounds like there’s pretty terrible/non-existent PI oversight. They are ultimately responsible for everything, and slow enrollment is on them too. Presumably the I/E criteria was known when you took the study, so their judgment toward their enrollment goal was also extremely poor. 
+
+You did make two major mistakes but it’s not going to impact your grad school. Accidental randomization definitely happens and is a major protocol deviation but as long as everything is documented and a CAPA establis",30,,,,
+mnuoe6e,2025-04-18,ClinicalResearch,comment,Comment on: Should I be worried about the possible IRB ramific...,"The people saying this is poor oversight sound like they've never been coordinators... the coordinator is responsible for following the approved protocol. Yes the PI is ultimately accountable, but that doesn't mean they have to micromanage and hold your hand through every step. 
+
+You were trained, but got mixed up and forgot what you were supposed to do. That is not great, but what you need to do now is not blame the others but rather think about how you can improve for the future. My recommenda",5,,,,
+mo1pvsc,2025-04-20,ClinicalResearch,comment,Comment on: Should I be worried about the possible IRB ramific...,"These are the things we look for when assessing mistakes like this:
+
+1. What is the risk assignment for this study? Is it greater than minimal risk? If GTMR, why isn’t the PI signing off on I&E? If the PI is signing off, why are they signing off on patients that don’t fit the criteria? Is PI oversight seriously lacking?
+
+2. How much risk was the patient in? This assessment would probably be low if there was a mod actively being worked on that would allow this patient to be eligible once accepted",1,,,,
+moymdej,2025-04-25,ClinicalResearch,comment,Comment on: Should I be worried about the possible IRB ramific...,"No don’t be worried but it is clear you don’t understand how to do consenting.
+
+Maybe you should delegate this task to a superior so you don’t make that mistake again.
+
+This is why we have I/E checklists in our source documentation. Maybe developing that will help you. The source and ICF should be versioned properly to avoid this mistake.",1,,,,
+mo0rixc,2025-04-19,ClinicalResearch,comment,Comment on: Should I be worried about the possible IRB ramific...,If an amendment was in progress to change the protocol then obviously it is not a major issue. Own up to the error.  Say you had heard about the amendment for this inclusion/exclusion criteria and assumed a protocol waiver was in place.  This will not be an issue with the IRB. They typically don’t care unless it involves the safety of the patient.,1,,,,
+1j7xj6h,2025-03-10,ClinicalResearch,post,Advice for internal audits,"I'm a CRC at an academic center working mostly with phase I/II oncology trials. We are still mainly doing remote visits with our monitors so I'm trying to come up with a process of ensuring that the physical study charts are kept up. I'd like to come up with a rubric to evaluate my charts and was hoping to get some advice from any other CRCs and CRAs. 
+
+Here's what I generally would like to address
+
+ICF, including reconsents - proper version used, all initials/signatures/dates obtained
+
+Eligibil",3,,,,
+mh0lh0q,2025-03-10,ClinicalResearch,comment,Comment on: Advice for internal audits...,"Also look at other forms of source documentation - paper EKGs, questionnaires, that sort of thing to make sure they are evaluated, signed, dated, complete (ALCOA-C+)
+
+If the protocol says something like “the treating investigator will document IP compliance in their clinic note” make sure that is happening - that’s one example of how a protocol can have requirement that’s a little outside what they routinely do, and it will be a finding if it’s not there.",3,,,,
+mh2r40u,2025-03-10,ClinicalResearch,comment,Comment on: Advice for internal audits...,"- Verify all study team members are delegated, have up to date CVs and GCP trainings, and documentation of protocol training (don't forget to collect amendment trainings as well) 
+
+- Make sure no one did a task they were not delegated to do
+
+- Check to make sure source matches the EDC
+
+- Check documentation for ALCOA
+
+- Read through the protocol with a fine toothed comb and make sure you aren't inadvertently going off protocol.. Example - if the protocol says you'll keep a log of something but y",1,,,,
+mh4u485,2025-03-10,ClinicalResearch,comment,Comment on: Advice for internal audits...,"Agree with the ALCOA comments especially concerning AE logs and PI review (be able to show that their review was contemporaneous). 
+Make sure the ICF process is documented for each subject. 
+Timing of IRB approvals of amendments and subject reconsents (ie make sure subject reconsented  at the next visit)",1,,,,
+mhhgzg8,2025-03-12,ClinicalResearch,comment,Comment on: Advice for internal audits...,"We are moving to an electronic filing system for these documents but still have physical binders and paper charts for paper documents like ICFs and I/E. We mainly do remote monitor visits because we upload everything to either SharePoint or the EMR for the CRAs to review. Even our deviations, IP accountability and AE documentation are in electronic systems. We do have a SOP for each physical binder/chart but honestly they fall behind all the time and only get completed/updated when we have an on",1,,,,
+m58w6zu,2025-01-03,ClinicalResearch,comment,Comment on: How Do You Prioritize Recruiting for Multiple Stud...,"When working in complex specialities like cancer this becomes an ethical question too.  IMO, if a subject is truly eligible for two trials, I would say it’s important they make a decision based on their preference and risk benefit tolerances.",2,,,,
+m523nll,2025-01-02,ClinicalResearch,comment,Comment on: How Do You Prioritize Recruiting for Multiple Stud...,"I am interested in this same question. Especially if you have multiple complex trials where the push to enroll conflicts with limitations on time, degree of pre and post coordination work, etc. I am very outspoken when it comes to prioritizing safety over “numbers” yet, falling on deaf ears.",1,,,,
+m579mu6,2025-01-03,ClinicalResearch,comment,Comment on: How Do You Prioritize Recruiting for Multiple Stud...,"All of the above! I make a written weekly plan prioritizing:
+-Timelines (what’s new or about to close)
+-Competitive enrollment (if I know it will move fast, like infectious disease or obesity)
+-Sponsor relationships
+-Study financials (are screen fails covered, what is screening revenue per patient, etc)",1,,,,
+1iht0qi,2025-02-04,ClinicalResearch,post,Disappeared guidance help??,"Hi there. Does anyone have a pdf version of the FDA’s “Enhancing the Diversity of Clinical Trial Populations—Eligibility Criteria, Enrollment Practices, and Trial Designs”? 
+
+I made the mistake of saving the document as a hyperlink instead of a pdf file so I can no longer access it following the EO from a couple weeks ago. ",13,,,,
+1gw07ye,2024-11-20,ClinicalResearch,post,Little things that can make a big difference,"Two recent queries come to mind. 
+
+One due to a H&P and CT scan being done 30 days prior to the registration date when per the eligibility criteria these are to be done within 28 days prior to registration. Sponsor discussion pending-but those two days could make the subject ineligible.
+
+The other was regarding an overall response reported as stringent complete response. Upon review, all the protocol criteria for this looks to be met with the exception of “absence of plasma cells by immunohistoc",5,,,,
+ly8x3ev,2024-11-21,ClinicalResearch,comment,Comment on: Little things that can make a big difference...,"Oncology- bladder cancer:  pt has to have years of a specific treatment and still have a positive biopsy and all the diagnostic work has to be done within a certain time point.
+
+It was a hard study due to I/E, and sponsor was barking about recruitment, while knowing their study population was far far too specific 
+
+The study design is everything, however, they did get their early FDA approval, and I have to always keep in mind:  the study is on one particular type of patient for a reason.  There",3,,,,
+ly5r5az,2024-11-20,ClinicalResearch,comment,Comment on: Little things that can make a big difference...,"Yes, especially in the eligibility criteria. A patient had a surgery for study eligibility. Shortly after, it was realized that his window for another small criteria was not met by a few days (and you can’t redo it) so he couldn’t do the study.",2,,,,
+1j8ro2k,2025-03-11,ClinicalResearch,post,Add that to the list of lies including: “Yes I have full oversight on this study” “Inclusion/Exclusion Criteria? Of course I know it..” and “I’m not in it for the money.”,,67,,,,
+mhhdnyd,2025-03-12,ClinicalResearch,comment,Comment on: Add that to the list of lies including: “Yes I hav...,"One of the PIs I support has 100+ studies she oversees. Honestly, I’m impressed when she shows up on a sponsor call or even remembers which study is which.",1,,,,
+1nqp35o,2025-09-25,ClinicalResearch,post,I/E Criteria,,330,,,,
+ng8kdp7,2025-09-25,ClinicalResearch,comment,Comment on: I/E Criteria...,Stolen,25,,,,
+ng8yjpb,2025-09-25,ClinicalResearch,comment,Comment on: I/E Criteria...,OMG. This is hilariously,6,,,,
+ngi39dm,2025-09-27,ClinicalResearch,comment,Comment on: I/E Criteria...,Would it be a PD if dated and didn’t meet the criteria?,4,,,,
+ng8lht0,2025-09-25,ClinicalResearch,comment,Comment on: I/E Criteria...,And do you have the source documentation to prove that?,49,,,,
+ngjpmm6,2025-09-27,ClinicalResearch,comment,Comment on: I/E Criteria...,"Yes, but maybe it's still worth it",2,,,,
+1jot765,2025-04-01,ClinicalResearch,post,"If you had a magic wand to fix clinical trial design & execution, what would you want?","Hey everyone!
+
+I'm a biomedical engineering student working on a research project about clinical trial design, and I'd love to learn from professionals who actually do this work every day.
+
+ If you had a magic wand and could create ANY tool or solution to make your life easier in clinical trials, what would it be? I'm trying to understand the real-world challenges that textbooks don't cover. 
+
+From my limited reading and coursework, these areas seem particularly challenging: 
+
+\- Protocol design",7,,,,
+mku9wuj,2025-04-01,ClinicalResearch,comment,Comment on: If you had a magic wand to fix clinical trial desi...,"There’s a variety of things and some of them are very ‘soft’ items that would help, but few companies seem to care about.
+Create easy to follow protocols, including a Schedule of Assessments that is easy to find and read. A good study design figure (color is great) and a figure highlighting patient journey/key steps in study scheme.
+A ‘patient centric’ study design that is fair with respect to medication, discontinuation rules, etc. Along those lines, get patient feedback and input/review on pro",11,,,,
+ml3063r,2025-04-02,ClinicalResearch,comment,Comment on: Letting someone know they are not eligible…...,"When I was a CRC I would tell patients something along the lines of “unfortunately due to the study requirements, you are not eligible to participate in the study.” Some patients continue to ask why and say like “well I have (specific indication) and this medication/device would change my life.” I would tell them that for this specific study, the criteria set in place is meant to keep patients safe and enrolling them when they are not eligible would potentially do more harm than good.",38,,,,
+ml33mo3,2025-04-02,ClinicalResearch,comment,Comment on: Letting someone know they are not eligible…...,"Tell them that unfortunately while they do not meet the inclusion criteria for being enrolled into the study that you greatly value their interest and their time. 
+
+Also, if you're allowed to, you may encourage them to look for other trials currently recruiting on clinicaltrials.gov. A lot of times potential subjects may think it's the end of the road for them if they do not get chosen for the one trial, so I think it's important to let them know there could be other studies they could potential",14,,,,
+ml4xnes,2025-04-02,ClinicalResearch,comment,Comment on: Letting someone know they are not eligible…...,"If it is within your institution’s policy I’d suggest you also consider delivering my the news by telephone instead of email. The biggest challenge for clinical trials is patient recruitment and, in my experience and insights from patient advocacy groups, the personal touch to speak live is very beneficial to keep a patient engaged and interested in other trials. This may include, as others suggested, providing an understanding of why they didn’t qualify but also enables a patient who may be ove",3,,,,
+ml4hh4s,2025-04-02,ClinicalResearch,comment,Comment on: Letting someone know they are not eligible…...,Inclusion/Exclusion Criteria,2,,,,
+ml33svw,2025-04-02,ClinicalResearch,comment,Comment on: Letting someone know they are not eligible…...,"I asked chatgpt and here:
+Subject: Study Eligibility Update
+
+Hi [First Name],
+
+Thank you so much for your interest in our study. After reviewing your information, I wanted to let you know that you do not meet the eligibility criteria for this particular study.
+
+I truly appreciate you taking the time to reach out and your willingness to participate in research—it really does make a difference. While you're not eligible for this study, please don't hesitate to reach out in the future if you'd like",7,,,,
+1hy94un,2025-01-10,ClinicalResearch,post,Do feasibility scams exist? ,"Hi researchers! I just got a feasibility for a study and I’ve run into a situation I’ve never experienced. When I’ve completed feasibilities previously, they’ve always had a comprehensive list of inclusion exclusion to base our projected recruitment numbers off of. This feasibility has… pretty much none of that. The only inclusion criteria they state is essentially “the patient has the condition, is a certain age, and the condition is xxx severity”. That’s it. I emailed the team asking for a ful",11,,,,
+m6fizmm,2025-01-10,ClinicalResearch,comment,Comment on: Do feasibility scams exist? ...,"I’ve seen this done. From the sponsor side, they may still be nailing down their target population and writing their full protocol so they won’t have a comprehensive list. Depending on the patient population, they may just want to see if the sites even see these patients (especially if it’s an uncommon disease). I’ve done oncology studies where the feasibility was more or less something like “untreated Stage 3 cancer who are eligible for surgery” which surprisingly knocks a lot of people out bec",30,,,,
+m6fn2f1,2025-01-10,ClinicalResearch,comment,Comment on: Do feasibility scams exist? ...,"Part of the challenge when these feasibility questionnaires are sent ‘at risk’ before a final protocol is cleared by FDA review. 
+The criteria may change and can be in flux, and could depend on FDA comments.",11,,,,
+m6fsnt0,2025-01-10,ClinicalResearch,comment,Comment on: Do feasibility scams exist? ...,"You know, once a sponsor told me that the only requirement to pass a feasibility/qualification visit is that the site has got a pool of patients where the target population can be extracted and enrolled in the protocol. That's it. Everything else is negotiable.",10,,,,
+m6fox32,2025-01-10,ClinicalResearch,comment,Comment on: Do feasibility scams exist? ...,"Agree with others that this just sounds like the target population or inclusion/exclusion criteria haven’t been nailed down yet. 
+
+It definitely doesn’t seem like a scam or phishing attempt, since they’re asking for typical feasibility information, just less of it than you’re used to. You’re being a little paranoid (though I would probably call it “cautious”).",5,,,,
+m6fv2ex,2025-01-10,ClinicalResearch,comment,Comment on: Do feasibility scams exist? ...,"This is like a tinder profile where someone wants to flesh out all of what you have to offer in a relationship when all they’ve given is a blurry photo and a hello.
+
+I think you’ve done your homework here. I would give them a number and be sure to state that this number assumes that there are no exclusion criteria for concurrent medical issues, no restricted medications, no extended time onsite for PK or cardiac studies, and no baseline standard of care requirements.
+
+I would be cautious to spen",4,,,,
+mscvp50,2025-05-14,ClinicalResearch,comment,Comment on: We are looking out for researchers to be featured ...,"What’s the Inclusion / Exclusion criteria? Do I need to fast? Will being featured in another magazine exclude me? What if I am not currently a researcher, but I am in school to become one, could I qualify? Is there a stipend? 😁",2,,,,
+1ik9dg7,2025-02-07,ClinicalResearch,post,New CRC seeking advice,"Hi looking for some advice!
+
+I’ve worked in the field of ophthalmology for approximately 8 years prior to starting as a CRC within the last 7 months. 
+
+Currently I am the only person to manage the studies at my site, however I do have a director in another state that helps with CTA’s/budgets. 
+
+Since starting I’ve had the opportunity to network and talk with other coordinators and have been told I have way too many studies for just myself to handle. (3 in maintenance, 2 actively enrolling, 1 enr",8,,,,
+n8ejxwi,2025-08-12,ClinicalResearch,comment,Comment on: I forgot to do a continuing review- study's been e...,"Do not go through with the patient visit. This is clinical research and things like this are going to happen. Report this to your IRB, fill out protocol deviation CRF, do root cause analysis, write CAPA revise your processes. Lesson learned, teach others not to make the same mistake.
+
+Edit: oh I forgot to say that when I first started in my current role, I asked the reg affairs coordinator why it appeared the continuing review wasn't done for one of our trials. She said it was because the IRB ex",116,,,,
+n8ek67u,2025-08-12,ClinicalResearch,comment,Comment on: I forgot to do a continuing review- study's been e...,"I'm a CRA. I would put in the request for continuing review tomorrow. On your internal protocol deviations log, enter a protocol deviation for the expired IRB approval with patients being seen during that time. Check your IRB guidelines to see what they consider as reportable protocol deviations. If their guidelines says that this type of event needs to be submitted, then submit this protocol deviation to the IRB. Write up a formal CAPA document/ Note To File about this. Include how the continui",47,,,,
+n8gk89t,2025-08-13,ClinicalResearch,comment,Comment on: I forgot to do a continuing review- study's been e...,"IRB here. Study activities should stop immediately. Do not do the patient visit until the study is no longer expired. Follow your local IRB protocols to get it up and running again, expect a few RNIs for study activities that have occurred during the time the study was expired, and come up with a great plan to prevent this from happening again. 
+
+We (IRBs) understand you’re human and make mistakes. What we have a harder time accepting is actions that were done deliberately, like performing a stu",13,,,,
+1grcq4b,2024-11-14,ClinicalResearch,post,SAE Vent! ,"I'm CSC at a large site. I've been doing SAE's for my group for the better part of a few years now (8yrs as a Data Coordinator/Data Specialist prior to being a CSC). I'm sure sponsors have their own reasoning but, it is so frustrating to have it written into the protocol to have SAE's begin at consent versus C1D1 or First study intervention. Maybe someone can enlighten me as to the logic behind it. SAE's beginning at consent and before C1D1 are clearly not going to be related to IP in any way, a",26,,,,
+lx4xwzu,2024-11-14,ClinicalResearch,comment,Comment on: SAE Vent! ...,"While I don't disagree with you, my wild shot in the dark would be because they want the SAE called out in order to determine if the patient should continue down the path of eligibility and possible enrollment (eg, subject was hospitalized, but after further review, subject can continue to screen). It's possible a site with less experience does not classify the event as Serious when it should have been, only to find out later, they should have never been enrolled.",21,,,,
+lx5a299,2024-11-14,ClinicalResearch,comment,Comment on: SAE Vent! ...,Do these studies require procedures with risk of complications during screening? I've worked on a lot of oncology trials that require biopsies and Sponsors want to know if the biopsy that only occurred because of their study requirements resulted in an SAE.,12,,,,
+lx6ez0s,2024-11-14,ClinicalResearch,comment,Comment on: SAE Vent! ...,"Safety here - one of the primary reasons screening SAEs are tracked in oncology is the data to use to see if something needs to be changed in the protocol like is the screening period too long and putting patient at risk or if the patients are sicker than sponsor anticipated and need to adjust protocol set up. With oncology as we are testing in patients and not healthy volunteers, the more data the better. ofc later on on the back end during say cohort review and interim analysis most of the dat",8,,,,
+1jvulvx,2025-04-10,ClinicalResearch,post,[England and Wales] Are we allowed to have an electronic site file?,"I wanted to check what others are doing regarding email documentation for CTIMPs.
+
+As I understand it, any important correspondence - whether external or interna - should be printed and filed in the paper site file under ""correspondence."" We were provided with folders for this purpose. It's vital for reconstructing trial conduct, especially in the event of an inspection.
+
+If an email is from a patient about symptoms, I get it signed by the PI, scan it into their electronic records, and then shre",1,,,,
+1ic0nub,2025-01-28,ClinicalResearch,post,How to Manage Difficult CRC/Study Coordinators?,"I have two CRC that I don’t know how to deal with, and I’m not sure if my strategies are working.
+
+One is the type who never checks emails and always calls. It could be to recite the entire medical history and ask if the patient meets criteria (something clearly explained in the protocol) or for any query that could be resolved in two minutes by reviewing the documents. Additionally, she doesn’t respond to queries or update pending pages, and her standard response is simply “that page does not a",16,,,,
+m9nclrm,2025-01-28,ClinicalResearch,comment,Comment on: How to Manage Difficult CRC/Study Coordinators?...,"Please, as a site manager, let the CRC’s manager know. I think many CRAs don’t know the manager of sites, so they have no one else to talk to other than the PI. 
+Our site has a CRC that is very…difficult.  I think that this CRC hides a lot of communications from me.  I’m trying to work with this CRC but he’s quite difficult. 
+
+Can you ask that the CRC’s supervisor and PI are either present at the end of the day monitoring wrap up, or get everyone on a call to discuss these issues?  
+
+I think you",16,,,,
+m9msqsj,2025-01-28,ClinicalResearch,comment,Comment on: How to Manage Difficult CRC/Study Coordinators?...,"Senior CRC here so I'm not sure how helpful this advice will be especially without knowing your role, but for the first person it sounds like they always expect you to be available to answer their small questions. I've made charts in the past, FAQs, and said things along the lines of ""I think this came up recently in a meeting. Do you remember what we decided? I have to run but you can check the meeting notes."" I've also delayed answering messages and emails from certain people who are like this",22,,,,
+m9n9qan,2025-01-28,ClinicalResearch,comment,Comment on: How to Manage Difficult CRC/Study Coordinators?...,"Here are few tips-
+
+1. Set the expectations in writing- in a meeting and have them send a summary email.
+
+2. You can choose mode of communication and ask them to respect it
+
+3. Ask them to study the protocol, apply the inclusion criteria and create an SOP, cheat sheet and run each patient history with the criteria and present you a yes/no- do it for 10 patients and then ask them to only run it by you- if they are in doubt.
+
+4. Phone use for personal purposes are no-no, make it clear or ask them ",3,,,,
+m9pe51f,2025-01-28,ClinicalResearch,comment,Comment on: How to Manage Difficult CRC/Study Coordinators?...,"You’ve got to talk to their manager, as others have mentioned. Or at least loop the manager in on your emails. As a former manager of CRCs, this is not behavior that is acceptable. Although I will say that we do not expect our site staff to sit with the CRA for the entirety of an onsite visit as they do have subjects to see in clinic and cannot devote all of their time to a CRA visit.",3,,,,
